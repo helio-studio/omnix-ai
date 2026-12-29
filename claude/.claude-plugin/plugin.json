@@ -1,0 +1,13 @@
+{
+  "name": "omnix",
+  "displayName": "Omnix",
+  "version": "0.1.0",
+  "description": "Omnix's coaching and nutrition knowledge, delivered through your Omnix account, plus the Omnix connector for coaches and their clients.",
+  "author": {
+    "name": "Omnix",
+    "url": "https://omnix.app"
+  },
+  "homepage": "https://omnix.app",
+  "keywords": ["coaching", "training", "nutrition", "fitness", "omnix"],
+  "privacyPolicyUrl": "https://omnix.app/privacy"
+}

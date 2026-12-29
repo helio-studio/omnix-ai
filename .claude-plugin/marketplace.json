@@ -1,0 +1,13 @@
+{
+  "name": "omnix",
+  "owner": {
+    "name": "Omnix"
+  },
+  "plugins": [
+    {
+      "name": "omnix",
+      "source": "./claude"
+    }
+  ],
+  "description": "Omnix's coaching and nutrition knowledge, delivered through your Omnix account."
+}

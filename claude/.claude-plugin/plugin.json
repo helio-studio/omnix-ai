@@ -8,6 +8,7 @@
     "url": "https://omnix.app"
   },
   "homepage": "https://omnix.app",
+  "icon": ".claude-plugin/icon.png",
   "keywords": ["coaching", "training", "nutrition", "fitness", "omnix"],
   "privacyPolicyUrl": "https://omnix.app/privacy"
 }
